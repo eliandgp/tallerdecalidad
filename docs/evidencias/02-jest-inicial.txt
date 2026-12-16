@@ -1,0 +1,22 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> taller-calidad-elian@1.0.0 test
+> jest --coverage --runInBand
+
+PASS tests/notas.test.js
+  ✓ promedio de 3 notas (2 ms)
+  ✓ estado aprobado
+
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |   72.72 |       25 |     100 |      70 |                   
+ notas.js |   72.72 |       25 |     100 |      70 | 12-15             
+----------|---------|----------|---------|---------|-------------------
+Jest: "global" coverage threshold for branches (80%) not met: 25%
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        0.34 s
+Ran all test suites.
+Código de salida: 1

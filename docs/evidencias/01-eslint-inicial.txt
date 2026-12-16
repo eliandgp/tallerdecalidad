@@ -1,0 +1,9 @@
+
+src/notas.js
+  2:3  error  Unexpected var, use let or const instead  no-var
+  3:8  error  Unexpected var, use let or const instead  no-var
+
+✖ 2 problems (2 errors, 0 warnings)
+  2 errors and 0 warnings potentially fixable with the `--fix` option.
+
+Código de salida: 1

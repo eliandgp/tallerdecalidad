@@ -1,3 +1,10 @@
 const { calcularPromedio, estado } = require('../src/notas');
-test('promedio de 3 notas', () => expect(calcularPromedio([3, 4, 5])).toBe(4));
-test('estado aprobado', () => expect(estado(4)).toBe('Aprobado'));
+test('promedio ordinario', () => expect(calcularPromedio([3,4,5])).toBe(4));
+test('lista vacía', () => expect(calcularPromedio([])).toBe(0));
+test('rechaza arreglo inválido', () => expect(() => calcularPromedio(null)).toThrow(TypeError));
+test('rechaza texto', () => expect(() => calcularPromedio([3,'4'])).toThrow(TypeError));
+test('una nota', () => expect(calcularPromedio([2])).toBe(2));
+test('limite aprobado', () => expect(estado(3)).toBe('Aprobado'));
+test('limite recupera', () => expect(estado(2)).toBe('Recupera'));
+test('reprobado', () => expect(estado(1.99)).toBe('Reprobado'));
+test('NaN', () => expect(() => estado(NaN)).toThrow(TypeError));
