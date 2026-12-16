@@ -9,7 +9,7 @@ Entregar un calculador que produzca resultados correctos para las notas de un ap
 - Integrar cambios mediante Pull Request revisado, con chequeos CI exitosos.
 
 ## 3. Estrategias
-Diseñar casos de frontera (2 y 3), lista vacía y datos incorrectos; ejecutar Jest y ESLint antes de integrar; inspeccionar cambios con una lista de chequeo. El workflow CI Calidad instala dependencias mediante npm ci, ejecuta lint y pruebas con cobertura, y conserva el reporte. Está preparado y probado localmente por sus comandos; queda verificar el workflow remoto y configurar protección de main.
+Diseñar casos de frontera (2 y 3), lista vacía y datos incorrectos; ejecutar Jest y ESLint antes de integrar; inspeccionar cambios con una lista de chequeo. El workflow CI Calidad instala dependencias mediante npm ci, ejecuta lint y pruebas con cobertura, y conserva el reporte. Se verificó la [ejecución remota CI Calidad #1](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897404968) con resultado exitoso. Queda confirmar la protección de main y la revisión del [PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6).
 
 ## 4. Roles
 

@@ -35,4 +35,4 @@ La prueba original de lista vacía falló con NaN; después de corregir, pasa. R
 - Código inicial en baseline/, pruebas en tests/, código corregido en src/.
 
 ## Publicación y validaciones pendientes
-Ver [trazabilidad y reproducción](PUBLICACION.md). Se requiere comprobar Actions en GitHub, revisar el PR con un compañero, tomar captura real de SonarQube for IDE y realizar validación de usuario. Las evidencias locales y remotas se distinguen; no se presenta como realizada ninguna actividad humana pendiente.
+Ver [trazabilidad y reproducción](PUBLICACION.md). La primera [ejecución de CI](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897404968) fue exitosa. El [Pull Request #6](https://github.com/eliandgp/tallerdecalidad/pull/6) está abierto para revisión de un compañero; falta tomar captura real de SonarQube for IDE y realizar validación de usuario. Las evidencias locales y remotas se distinguen; no se presenta como realizada ninguna actividad humana pendiente.

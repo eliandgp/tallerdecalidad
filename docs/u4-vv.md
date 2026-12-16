@@ -8,7 +8,7 @@
 | estado(NaN) clasifica como reprobado | Media | Corregido localmente | Test NaN |
 | var y anidamiento de estado | Baja | Corregido localmente | ESLint inicial y final; inspección del código |
 
-La guía propone realizar el cambio en mejora/estado y solicitar revisión. El PR no existe todavía en el repositorio remoto; la checklist registra la inspección local y no sustituye la revisión de pares.
+La guía propone realizar el cambio en mejora/estado y solicitar revisión. La mejora está presentada en el [PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6); la checklist registra la inspección local y no sustituye la revisión de pares. CI verificó los 11 casos en GitHub.
 
 ## Prueba de aceptación
 Historia: como docente quiero ver el estado de un aprendiz según su promedio para identificar si aprueba, recupera o reprueba.

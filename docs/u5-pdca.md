@@ -5,7 +5,7 @@ Problema: cobertura de ramas del 25 % con dos pruebas y dos errores ESLint (var)
 Acciones: ampliar pruebas, corregir promedio vacío, simplificar estado, validar entradas y activar control automático.
 
 ## Do
-Se reprodujo el código original y se añadieron tres pruebas de la guía: recupera, reprobado y lista vacía. Esta última falló (esperado 0, observado NaN). Se extrajeron validación y clasificación, se sustituyó var y se agregaron pruebas de frontera y aceptación. El trabajo está listo para llevar a mejora/estado; no se afirma que exista un PR remoto.
+Se reprodujo el código original y se añadieron tres pruebas de la guía: recupera, reprobado y lista vacía. Esta última falló (esperado 0, observado NaN). Se extrajeron validación y clasificación, se sustituyó var y se agregaron pruebas de frontera y aceptación. El trabajo se publicó en mejora/estado ([PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6)). GitHub Actions completó la [primera ejecución](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897404968) con 11/11 pruebas y 100 % de cobertura.
 
 ## Check
 
@@ -20,4 +20,4 @@ Se reprodujo el código original y se añadieron tres pruebas de la guía: recup
 No se afirma que disminuyó la complejidad ciclomática: la refactorización reduce el anidamiento y elimina var; la complejidad máxima se mantiene en 3.
 
 ## Act
-Conservar pruebas de regresión, hacer obligatoria la comprobación de ramas y lint, revisar cada PR y actualizar la matriz en cada iteración. Validar el pipeline y la revisión humana en GitHub antes de dar por concluido el control remoto.
+Conservar pruebas de regresión, hacer obligatoria la comprobación de ramas y lint, revisar cada PR y actualizar la matriz en cada iteración. El pipeline ya pasó; falta la revisión humana del PR y la validación por un usuario antes de completar la integración.

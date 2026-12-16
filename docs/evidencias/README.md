@@ -9,3 +9,5 @@ Archivos TXT: salida real de Jest y ESLint en una reproducción local de la cons
 - 05: ESLint termina con código 0 y no muestra hallazgos.
 
 Los informes HTML están en cobertura-inicial/index.html y cobertura-final/index.html. Descárgalos junto con sus archivos auxiliares para abrirlos en el navegador. No corresponden a ejecuciones de GitHub Actions ni a un análisis de SonarQube.
+
+- [06: evidencia remota de GitHub Actions](06-ci-github.md), ejecución exitosa del pipeline en la rama de mejora.

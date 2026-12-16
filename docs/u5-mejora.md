@@ -18,7 +18,7 @@ Diagrama editable: [causa raíz](causa-raiz.drawio).
 | Funciones innecesarias | No identificado en el alcance | No agregar funcionalidades fuera de requisitos |
 | Cambio de contexto | No existe registro de tiempo | Limitar tareas en curso |
 
-Los Issues #1–#5 existentes permiten controlar las correcciones, pruebas, CI y documentación; confirmar el cierre con evidencia remota y registrar nuevos desperdicios como mejoras si corresponden.
+Los Issues #1–#5 existentes permiten controlar las correcciones, pruebas, CI y documentación; los cinco Issues registran comentarios de evidencia y están cerrados técnicamente. La revisión humana permanece pendiente en el PR #6. Registrar nuevos desperdicios como mejoras si corresponden.
 
 | Iteración | Cobertura ramas Jest | Errores ESLint | Advertencias ESLint | Pruebas |
 |---|---:|---:|---:|---:|

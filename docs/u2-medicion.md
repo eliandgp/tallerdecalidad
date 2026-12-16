@@ -14,7 +14,7 @@ Se reprodujo el código inicial de la guía (con dos pruebas básicas) y se midi
 | Fiabilidad | Cobertura de ramas (Jest) | ≥80 % | 25 % | 100 % | Sí |
 | Adecuación funcional | Pruebas ejecutadas y aprobadas | 100 % | 2/2 (suite básica) | 11/11 | Sí, suite final |
 | Adecuación funcional | Defectos detectados por las pruebas actuales sin resolver | 0 | 1 con la suite ampliada de 5 | 0 en la suite final | Sí, alcance probado |
-| Proyecto | Tareas terminadas / total (tablero aportado) | 100 % | 2/5 = 40 % en la captura | Pendiente de actualizar en GitHub | No verificado |
+| Proyecto | Tareas terminadas / total (tablero aportado) | 100 % | 2/5 = 40 % en la captura | 5/5 Issues cerrados; columnas del Project no verificadas | Sí, cierre técnico de Issues |
 
 El análisis de complejidad cuenta un camino de entrada más las decisiones de cada función (máximo 3 en ambas versiones); se reduce la profundidad del anidamiento de estado mediante retornos anticipados. ESLint usa la configuración de la guía con umbral 3. No se confunde una inspección local con un informe real de SonarQube.
 
@@ -28,4 +28,4 @@ El análisis de complejidad cuenta un camino de entrada más las decisiones de c
 Decisiones: primero cubrir los casos de recuperación, reprobación y lista vacía; corregir la división por cero y validar entradas; aplicar lint y umbral de cobertura como puertas del pipeline. Una cobertura alta mide ejecución, no garantiza que el resultado sea correcto.
 
 ## Tablero
-Se identificaron cinco Issues del repositorio [tallerdecalidad](https://github.com/eliandgp/tallerdecalidad/issues). La captura aportada muestra dos en Done, dos en Por Hacer y uno En Revisión. El avance es 40 % en esa evidencia, no el avance actual certificado. Puntos por sesión: no existe registro suficiente; asignar estimación antes de la próxima iteración. Pendiente: captura real de Problems en VS Code (SonarQube for IDE) y captura actualizada de Projects.
+Se identificaron cinco Issues del repositorio [tallerdecalidad](https://github.com/eliandgp/tallerdecalidad/issues). La captura aportada muestra dos en Done, dos en Por Hacer y uno En Revisión. El avance era 40 % en esa evidencia. El repositorio registra ahora 5/5 Issues cerrados tras publicar y ejecutar CI; no se han inspeccionado los estados actuales de las columnas del Project ni realizado la revisión independiente. Puntos por sesión: no existe registro suficiente; asignar estimación antes de la próxima iteración. Pendiente: captura real de Problems en VS Code (SonarQube for IDE) y captura actualizada de Projects.

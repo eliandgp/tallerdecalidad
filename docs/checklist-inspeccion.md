@@ -6,4 +6,5 @@
 - [x] Cada función pública tiene pruebas.
 - [x] Lista vacía controlada y entradas no numéricas rechazadas.
 - [x] ESLint sin errores ni advertencias en ejecución local.
-- [ ] Revisión independiente del Pull Request y comentarios de un compañero.
+- [x] Pipeline remoto exitoso: [CI Calidad #1](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897404968).
+- [ ] Revisión independiente del [PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6) y comentarios de un compañero.
