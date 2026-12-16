@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "test": "jest --coverage",
-    "lint": "eslint src tests/*.test.js --max-warnings 0"
+    "lint": "eslint src tests/*.test.js --max-warnings 0",
+    "test:nativo": "node --test --experimental-test-coverage --test-coverage-include=src/notas.js tests/nativo.test.cjs"
   },
   "devDependencies": {
     "jest": "^29.7.0",

@@ -1,0 +1,29 @@
+# Mejora continua — DMAIC y Lean
+
+| Fase DMAIC | Resultado |
+|---|---|
+| Definir | Evitar NaN y clasificaciones inválidas |
+| Medir | Ramas 25 %, dos errores de lint, falla 1 de 5 en suite ampliada |
+| Analizar | Casos válidos solamente; falta regla para lista vacía y otras entradas inválidas |
+| Mejorar | Retorno 0 para lista vacía, validación de entradas y clasificación sin anidamiento |
+| Controlar | Umbral Jest, ESLint, checklist y workflow |
+
+Diagrama editable: [causa raíz](causa-raiz.drawio).
+
+| Desperdicio Lean | Evidencia | Acción |
+|---|---|---|
+| Defectos | NaN reproducido antes de corregir | Prueba de regresión |
+| Retrabajo | Corrección posterior a casos de frontera | Definir criterios antes de programar |
+| Espera | Revisión remota aún sin realizar | Solicitar revisor antes de fusionar |
+| Funciones innecesarias | No identificado en el alcance | No agregar funcionalidades fuera de requisitos |
+| Cambio de contexto | No existe registro de tiempo | Limitar tareas en curso |
+
+Los Issues #1–#5 existentes permiten controlar las correcciones, pruebas, CI y documentación; confirmar el cierre con evidencia remota y registrar nuevos desperdicios como mejoras si corresponden.
+
+| Iteración | Cobertura ramas Jest | Errores ESLint | Advertencias ESLint | Pruebas |
+|---|---:|---:|---:|---:|
+| Original, dos casos | 25 % | 2 | 0 | 2/2; falla umbral |
+| Original, cinco casos | 100 % | 2 (sin cambio de código) | 0 | 4/5 |
+| Código corregido | 100 % | 0 | 0 | 11/11 |
+
+La tendencia demuestra mejoras reales en corrección y cobertura. No se debe confundir 100 % de cobertura con ausencia de defectos. La regla de cierre es que pasen las pruebas y la revisión, no solamente que el número de cobertura sea alto.

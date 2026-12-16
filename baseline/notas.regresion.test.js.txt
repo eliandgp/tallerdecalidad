@@ -1,0 +1,6 @@
+const { calcularPromedio, estado } = require('../src/notas');
+test('promedio de 3 notas', () => expect(calcularPromedio([3, 4, 5])).toBe(4));
+test('estado aprobado', () => expect(estado(4)).toBe('Aprobado'));
+test('promedio con lista vacía no debe ser NaN', () => expect(calcularPromedio([])).toBe(0));
+test('estado recupera entre 2 y 3', () => expect(estado(2.5)).toBe('Recupera'));
+test('estado reprobado bajo 2', () => expect(estado(1)).toBe('Reprobado'));

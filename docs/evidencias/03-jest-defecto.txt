@@ -1,0 +1,41 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> taller-calidad-elian@1.0.0 test
+> jest --coverage --runInBand
+
+FAIL tests/notas.test.js
+  ✓ promedio de 3 notas (2 ms)
+  ✓ estado aprobado (1 ms)
+  ✕ promedio con lista vacía no debe ser NaN (2 ms)
+  ✓ estado recupera entre 2 y 3
+  ✓ estado reprobado bajo 2
+
+  ● promedio con lista vacía no debe ser NaN
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: NaN
+
+      2 | test('promedio de 3 notas', () => expect(calcularPromedio([3, 4, 5])).toBe(4));
+      3 | test('estado aprobado', () => expect(estado(4)).toBe('Aprobado'));
+    > 4 | test('promedio con lista vacía no debe ser NaN', () => expect(calcularPromedio([])).toBe(0));
+        |                                                                                     ^
+      5 | test('estado recupera entre 2 y 3', () => expect(estado(2.5)).toBe('Recupera'));
+      6 | test('estado reprobado bajo 2', () => expect(estado(1)).toBe('Reprobado'));
+      7 |
+
+      at Object.toBe (tests/notas.test.js:4:85)
+
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |     100 |      100 |     100 |     100 |                   
+ notas.js |     100 |      100 |     100 |     100 |                   
+----------|---------|----------|---------|---------|-------------------
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 4 passed, 5 total
+Snapshots:   0 total
+Time:        0.403 s, estimated 1 s
+Ran all test suites.
+Código de salida: 1
