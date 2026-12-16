@@ -20,4 +20,4 @@ Se reprodujo el código original y se añadieron tres pruebas de la guía: recup
 No se afirma que disminuyó la complejidad ciclomática: la refactorización reduce el anidamiento y elimina var; la complejidad máxima se mantiene en 3.
 
 ## Act
-Conservar pruebas de regresión, hacer obligatoria la comprobación de ramas y lint, revisar cada PR y actualizar la matriz en cada iteración. El pipeline ya pasó; falta la revisión humana del PR y la validación por un usuario antes de completar la integración.
+Conservar pruebas de regresión, hacer obligatoria la comprobación de ramas y lint, revisar cada PR y actualizar la matriz en cada iteración. El pipeline pasó y el PR se integró en main. La revisión humana y la validación por un usuario no se realizaron en este cierre técnico; se recomiendan en la próxima iteración.

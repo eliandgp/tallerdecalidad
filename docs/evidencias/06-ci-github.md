@@ -10,4 +10,4 @@
 
 El registro también informa advertencias de obsolescencia de dependencias/acciones, distintas de los hallazgos ESLint. Se conservan las versiones previstas por la guía para reproducibilidad; una actualización posterior requiere volver a medir.
 
-[PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6) abierto: pendiente revisión de pares y validación humana.
+[PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6) fusionado en main, commit `2c36ae285fa0e21eb2cd681713651dbfac84ea35`. La [ejecución #4](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897774145) previa a la fusión fue exitosa. Cierre técnico autorizado sin revisión de pares ni validación humana.

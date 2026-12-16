@@ -34,5 +34,5 @@ La prueba original de lista vacía falló con NaN; después de corregir, pasa. R
 - [U5. PDCA](docs/u5-pdca.md), [DMAIC y Lean](docs/u5-mejora.md)
 - Código inicial en baseline/, pruebas en tests/, código corregido en src/.
 
-## Publicación y validaciones pendientes
-Ver [trazabilidad y reproducción](PUBLICACION.md). La primera [ejecución de CI](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897404968) fue exitosa. El [Pull Request #6](https://github.com/eliandgp/tallerdecalidad/pull/6) está abierto para revisión de un compañero; falta tomar captura real de SonarQube for IDE y realizar validación de usuario. Las evidencias locales y remotas se distinguen; no se presenta como realizada ninguna actividad humana pendiente.
+## Cierre del ejercicio
+Ver [trazabilidad y reproducción](PUBLICACION.md). La primera [ejecución de CI](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897404968) fue exitosa. El [Pull Request #6](https://github.com/eliandgp/tallerdecalidad/pull/6) fue fusionado en `main` tras una [ejecución exitosa de CI](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897774145). Los cinco Issues están cerrados. Se autorizó el cierre técnico del ejercicio sin revisión independiente de un compañero; la validación humana y la captura real de SonarQube for IDE no se realizaron. Las evidencias locales y remotas se distinguen; no se presenta como realizada ninguna actividad humana pendiente.

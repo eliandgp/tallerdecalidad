@@ -18,7 +18,7 @@ Diagrama editable: [causa raíz](causa-raiz.drawio).
 | Funciones innecesarias | No identificado en el alcance | No agregar funcionalidades fuera de requisitos |
 | Cambio de contexto | No existe registro de tiempo | Limitar tareas en curso |
 
-Los Issues #1–#5 existentes permiten controlar las correcciones, pruebas, CI y documentación; los cinco Issues registran comentarios de evidencia y están cerrados técnicamente. La revisión humana permanece pendiente en el PR #6. Registrar nuevos desperdicios como mejoras si corresponden.
+Los Issues #1–#5 existentes permiten controlar las correcciones, pruebas, CI y documentación; los cinco Issues registran comentarios de evidencia y están cerrados técnicamente. El PR #6 se integró en main tras verificar CI; no se realizó revisión humana. Registrar nuevos desperdicios como mejoras si corresponden.
 
 | Iteración | Cobertura ramas Jest | Errores ESLint | Advertencias ESLint | Pruebas |
 |---|---:|---:|---:|---:|
@@ -26,4 +26,4 @@ Los Issues #1–#5 existentes permiten controlar las correcciones, pruebas, CI y
 | Original, cinco casos | 100 % | 2 (sin cambio de código) | 0 | 4/5 |
 | Código corregido | 100 % | 0 | 0 | 11/11 |
 
-La tendencia demuestra mejoras reales en corrección y cobertura. No se debe confundir 100 % de cobertura con ausencia de defectos. La regla de cierre es que pasen las pruebas y la revisión, no solamente que el número de cobertura sea alto.
+La tendencia demuestra mejoras reales en corrección y cobertura. No se debe confundir 100 % de cobertura con ausencia de defectos. La regla recomendada de cierre contempla pruebas y revisión, no solamente el número de cobertura. En este ejercicio se hizo una excepción autorizada para el cierre técnico sin revisión de pares.

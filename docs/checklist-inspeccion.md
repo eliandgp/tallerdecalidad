@@ -7,4 +7,5 @@
 - [x] Lista vacía controlada y entradas no numéricas rechazadas.
 - [x] ESLint sin errores ni advertencias en ejecución local.
 - [x] Pipeline remoto exitoso: [CI Calidad #1](https://github.com/eliandgp/tallerdecalidad/actions/runs/49897404968).
-- [ ] Revisión independiente del [PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6) y comentarios de un compañero.
+- [x] Integración técnica del [PR #6](https://github.com/eliandgp/tallerdecalidad/pull/6) con CI exitoso.
+- [ ] Revisión independiente y comentarios de un compañero: no realizados.
